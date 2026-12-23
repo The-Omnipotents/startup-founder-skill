@@ -1,0 +1,8 @@
+{
+  "name": "omnifounder",
+  "version": "0.6.1",
+  "description": "A small startup team for Claude Code: a co-founder and ten specialist agents, with commands that take a project from a vague client idea to requirements, plan, build, independent verification and launch, with approval gates you control.",
+  "author": { "name": "Ishan" },
+  "license": "MIT",
+  "keywords": ["startup", "agents", "product", "planning", "delivery"]
+}
